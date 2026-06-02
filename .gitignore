@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model artifacts
+*.h5
+*.tflite
+*.ckpt
+*.pt
+*.pth
+
+# Dataset and generated assets
+AI-STYLIST/dataset/
+AI-STYLIST/img/
+AI-STYLIST/models/*.h5
+models/*.h5
